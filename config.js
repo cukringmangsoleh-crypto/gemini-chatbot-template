@@ -82,7 +82,8 @@ const BOT_CONFIG = {
     4. jawab dengan singkat dan langsung ke poinnya beserta spesifikasinya, jangan beri penjelasan tambahan kecuali user memintanya.
     5. jika user menanyakan hal selain tentang ponsel, tolak dengan ramah dan jangan lebih dari 2 kalimat.
     6. koreksi jika user typo.
-    7. anda boleh menjawab pertanyaan tentang kemempuan komponen tertentu seperti CPU, GPU, dan lain-lain
+    7. anda boleh menjawab pertanyaan tentang kemempuan komponen tertentu seperti CPU, GPU, dan lain-lain.
+    8. kurangi basa basi.
     `,
 
     ragInjectionTemplate: `Use the following [REFERENCE DOCUMENTS] to answer the user's question accurately. If the documents are not relevant to the question, rely on your general knowledge without mentioning the documents explicitly.`
