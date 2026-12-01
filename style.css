@@ -9,7 +9,7 @@
     --accent-hover: #007AA3;
     --accent-glow: rgba(99, 102, 241, 0.25);
     --user-bubble: #48877B;
-    --user-text: #0D0D0D;
+    --user-text: #ffffff;
     --bot-bubble: #48877B;
     --border-color: rgba(255, 255, 255, 0.08);
     --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.35);
@@ -26,7 +26,7 @@
     --accent-hover: #4338ca;
     --accent-glow: rgba(79, 70, 229, 0.15);
     --user-bubble: #75FF8A;
-    --user-text: #ffffff;
+    --user-text: #0D0D0D;
     --bot-bubble: #C4C4C4;
     --border-color: rgba(15, 23, 42, 0.1);
     --shadow-md: 0 8px 25px rgba(15, 23, 42, 0.06);
